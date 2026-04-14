@@ -3,13 +3,14 @@ package game;
 import model.GameStatus;
 import model.Result;
 import ui.Console;
+import ui.UI;
 
 import java.io.IOException;
 
 public class StartGame {
     private GameStatus gameStatus = new GameStatus();
     public void playGame() throws IOException {
-        Console console = new Console();
+        UI console = new Console();
         int length = console.chooseWordLength();
         WordReader wordReader = new WordReader("words.txt");
         WordleGame wordleGame = new WordleGame(wordReader.randomWord(length));
