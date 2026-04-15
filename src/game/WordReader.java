@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-public class WordReader {
+public class WordReader implements WordSource {
     private List<String> words;
     private Random random;
 

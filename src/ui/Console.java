@@ -4,7 +4,7 @@ import model.Result;
 
 import java.util.Scanner;
 
-public class Console {
+public class Console implements UI {
     Scanner input = new Scanner(System.in);
     public String inputWord(int lenght) {
         while (true) {
