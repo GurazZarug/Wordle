@@ -1,4 +1,4 @@
-import game.StartGame;
+import game.GameStarter;
 import model.GameStatus;
 
 import java.io.IOException;
@@ -6,7 +6,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        StartGame startGame = new StartGame();
+        GameStarter gameStarter = new GameStarter();
         Scanner scanner = new Scanner(System.in);
         GameStatus gameStatus = new GameStatus();
         while (true) {
@@ -18,7 +18,7 @@ public class Main {
 
             }
             else if (choice.equals("1")) {
-                startGame.playGame();
+                gameStarter.playGame();
             }
             else if (choice.equals("0")) {
                 gameStatus.gameStats();

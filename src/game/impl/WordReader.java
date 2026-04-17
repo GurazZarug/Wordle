@@ -1,4 +1,6 @@
-package game;
+package game.impl;
+
+import game.WordProvider;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -8,7 +10,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-public class WordReader implements WordSource {
+public class WordReader implements WordProvider {
     private List<String> words;
     private Random random;
 

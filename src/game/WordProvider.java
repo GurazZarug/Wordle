@@ -2,6 +2,6 @@ package game;
 
 import java.io.IOException;
 
-public interface WordSource {
+public interface WordProvider {
     String randomWord(int length) throws IOException;
 }

@@ -1,13 +1,14 @@
 package game;
 
+import game.impl.WordReader;
 import model.GameStatus;
 import model.Result;
-import ui.Console;
+import ui.impl.Console;
 import ui.UI;
 
 import java.io.IOException;
 
-public class StartGame {
+public class GameStarter {
     private GameStatus gameStatus = new GameStatus();
     public void playGame() throws IOException {
         UI console = new Console();

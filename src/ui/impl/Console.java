@@ -1,6 +1,7 @@
-package ui;
+package ui.impl;
 
 import model.Result;
+import ui.UI;
 
 import java.util.Scanner;
 
