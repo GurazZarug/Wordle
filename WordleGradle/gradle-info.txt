@@ -1,0 +1,150 @@
+﻿Текущая кодовая страница: 1251
+Initialized native services in: C:\Users\╠ ёэр  °ъєЁър\.gradle\native
+Initialized jansi services in: C:\Users\╠ ёэр  °ъєЁър\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\╨Ь╤П╤Б╨╜╨░╤П ╤И╨║╤Г╤А╨║╨░\.gradle\daemon\9.3.0 Command: C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -XX:MaxMetaspaceSize=384m -XX:+HeapDumpOnOutOfMemoryError -Xms256m -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant -cp C:\Users\╨Ь╤П╤Б╨╜╨░╤П ╤И╨║╤Г╤А╨║╨░\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\gradle-daemon-main-9.3.0.jar -javaagent:C:\Users\╨Ь╤П╤Б╨╜╨░╤П ╤И╨║╤Г╤А╨║╨░\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\agents\gradle-instrumentation-agent-9.3.0.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.0
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.031 secs.
+The client will now receive all logging from the daemon (pid: 20808). The daemon log file: C:\Users\╨Ь╤П╤Б╨╜╨░╤П ╤И╨║╤Г╤А╨║╨░\.gradle\daemon\9.3.0\daemon-20808.out.log
+Daemon will be stopped at the end of the build 
+Using 12 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot, JAVA_VERSION=21.0.10, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.10+7-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.10+7-LTS, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [F:\homework\Worldle\WordleGradle] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'F:\homework\Worldle\WordleGradle\settings.gradle'.
+Projects loaded. Root project using build file 'F:\homework\Worldle\WordleGradle\build.gradle'.
+Included projects: [root project 'WordleGradle']
+
+> Configure project :
+Evaluating root project 'WordleGradle' using build file 'F:\homework\Worldle\WordleGradle\build.gradle'.
+Resolved plugin [id: 'java']
+Resolved plugin [id: 'application']
+All projects evaluated.
+Task name matched 'clean'
+Task name matched 'test'
+Selected primary task 'clean' from project :
+Selected primary task 'test' from project :
+Tasks to be executed: [task ':clean', task ':compileJava', task ':processResources', task ':classes', task ':compileTestJava', task ':processTestResources', task ':testClasses', task ':test']
+Tasks that were excluded: []
+Resolve mutations for :clean (Thread[#62,Execution worker,5,main]) started.
+:clean (Thread[#62,Execution worker,5,main]) started.
+destroyer locations for task group 0 (Thread[#61,included builds,5,main]) started.
+
+> Task :clean
+Caching disabled for task ':clean' because:
+  Build cache is disabled
+Task ':clean' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :compileJava (Thread[#62,Execution worker,5,main]) started.
+:compileJava (Thread[#62,Execution worker,5,main]) started.
+
+> Task :compileJava
+Caching disabled for task ':compileJava' because:
+  Build cache is disabled
+Task ':compileJava' is not up-to-date because:
+  Output property 'destinationDirectory' file F:\homework\Worldle\WordleGradle\build\classes\java\main has been removed.
+  Output property 'destinationDirectory' file F:\homework\Worldle\WordleGradle\build\classes\java\main\game has been removed.
+  Output property 'destinationDirectory' file F:\homework\Worldle\WordleGradle\build\classes\java\main\game\GameStarter.class has been removed.
+  and more...
+The input changes require a full rebuild for incremental task ':compileJava'.
+Compilation mode: in-process compilation
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot'.
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.014 secs.
+Created classpath snapshot for incremental compilation in 0.003 secs.
+Resolve mutations for :processResources (Thread[#62,Execution worker,5,main]) started.
+:processResources (Thread[#62,Execution worker,5,main]) started.
+
+> Task :processResources NO-SOURCE
+Skipping task ':processResources' as it has no source files and no previous output files.
+Resolve mutations for :classes (Thread[#62,Execution worker,5,main]) started.
+:classes (Thread[#62,Execution worker,5,main]) started.
+
+> Task :classes
+Skipping task ':classes' as it has no actions.
+Resolve mutations for :compileTestJava (Thread[#62,Execution worker,5,main]) started.
+:compileTestJava (Thread[#62,Execution worker,5,main]) started.
+
+> Task :compileTestJava
+Caching disabled for task ':compileTestJava' because:
+  Build cache is disabled
+Task ':compileTestJava' is not up-to-date because:
+  Output property 'destinationDirectory' file F:\homework\Worldle\WordleGradle\build\classes\java\test has been removed.
+  Output property 'destinationDirectory' file F:\homework\Worldle\WordleGradle\build\classes\java\test\AppTest.class has been removed.
+  Output property 'options.generatedSourceOutputDirectory' file F:\homework\Worldle\WordleGradle\build\generated\sources\annotationProcessor\java\test has been removed.
+  and more...
+The input changes require a full rebuild for incremental task ':compileTestJava'.
+Compilation mode: in-process compilation
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot'.
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.001 secs.
+Created classpath snapshot for incremental compilation in 0.008 secs.
+Resolve mutations for :processTestResources (Thread[#64,Execution worker Thread 3,5,main]) started.
+:processTestResources (Thread[#64,Execution worker Thread 3,5,main]) started.
+
+> Task :processTestResources NO-SOURCE
+Skipping task ':processTestResources' as it has no source files and no previous output files.
+Resolve mutations for :testClasses (Thread[#64,Execution worker Thread 3,5,main]) started.
+:testClasses (Thread[#64,Execution worker Thread 3,5,main]) started.
+
+> Task :testClasses
+Skipping task ':testClasses' as it has no actions.
+Resolve mutations for :test (Thread[#64,Execution worker Thread 3,5,main]) started.
+:test (Thread[#64,Execution worker Thread 3,5,main]) started.
+./gradlew : Could not write standard input to Gradle Test Executor 1.
+строка:1 знак:1
++ ./gradlew clean test --no-daemon --info 2>&1 | Out-File -Encoding utf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Could not write...est Executor 1.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+java.io.IOException: ╨Ш╨┤╨╡╤В ╨╖╨░╨║╤А╤Л╤В╨╕╨╡ ╨║╨░╨╜╨░╨╗╨░
+	at java.base/java.io.FileOutputStream.writeBytes(Native Method)
+	at java.base/java.io.FileOutputStream.write(FileOutputStream.java:367)
+	at java.base/java.io.BufferedOutputStream.flushBuffer(BufferedOutputStream.java:125)
+	at java.base/java.io.BufferedOutputStream.implFlush(BufferedOutputStream.java:252)
+	at java.base/java.io.BufferedOutputStream.flush(BufferedOutputStream.java:240)
+	at org.gradle.process.internal.streams.ExecOutputHandleRunner.writeBuffer(ExecOutputHandleRunner.java:98)
+	at org.gradle.process.internal.streams.ExecOutputHandleRunner.forwardContent(ExecOutputHandleRunner.java:85)
+	at org.gradle.process.internal.streams.ExecOutputHandleRunner.run(ExecOutputHandleRunner.java:64)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+> Task :test FAILED
+Caching disabled for task ':test' because:
+  Build cache is disabled
+Task ':test' is not up-to-date because:
+  Task has failed previously.
+Starting process 'Gradle Test Executor 1'. Working directory: F:\homework\Worldle\WordleGradle Command: C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin\java.exe -Dorg.gradle.internal.worker.tmpdir=F:\homework\Worldle\WordleGradle\build\tmp\test\work @C:\Users\╨Ь╤П╤Б╨╜╨░╤П ╤И╨║╤Г╤А╨║╨░\.gradle\.tmp\gradle-worker-classpath11327865085545169351txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+Error: Could not find or load main class worker.org.gradle.process.internal.worker.GradleWorkerMain
+Caused by: java.lang.ClassNotFoundException: worker.org.gradle.process.internal.worker.GradleWorkerMain
+Generating HTML test report...
+Finished generating test html results (0.015 secs) into: F:\homework\Worldle\WordleGradle\build\reports\tests\test
+Finished generating test XML results (0.0 secs) into: F:\homework\Worldle\WordleGradle\build\test-results\test
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':test'.
+> Test process encountered an unexpected problem.
+   > Process 'Gradle Test Executor 1' finished with non-zero exit value 1
+
+* Try:
+> Check common problems https://docs.gradle.org/9.3.0/userguide/java_testing.html#sec:java_testing_troubleshooting.
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5s
+4 actionable tasks: 4 executed
+Watched directory hierarchies: [F:\homework\Worldle\WordleGradle]
